@@ -59,7 +59,7 @@ ext {
     datastoreVersion = "1.3.0"
 
     // Other
-    protobufVersion = '4.37.0' // For Proto Datastore. Maybe keep in sync with other versions.
+    protobufVersion = '4.37.1' // For Proto Datastore. Maybe keep in sync with other versions.
 
     // Testing
     junitVersion = "1.3.0"
